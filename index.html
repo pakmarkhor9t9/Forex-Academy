@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Talha Forex Academy | Escape The Matrix — Official Portal</title>
+    <!-- Google Fonts: Premium Sans + Serif -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0A0A0A;
+            color: #EAEAEA;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        h1, h2, h3, .logo, .campus-card h3, .stats-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 3.2rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            background: linear-gradient(135deg, #FFFFFF 20%, #C8A86B 90%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .section-subhead {
+            text-align: center;
+            color: #A0A0A0;
+            max-width: 700px;
+            margin: 0 auto 50px;
+            font-size: 1.1rem;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(10, 10, 10, 0.85);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(200, 168, 107, 0.25);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, #FFF, #D4AF37);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+        .nav-links a {
+            color: #DDD;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+        .nav-links a:hover { color: #C8A86B; }
+        .nav-btn {
+            background: transparent;
+            border: 1.5px solid #C8A86B;
+            padding: 8px 24px;
+            border-radius: 40px;
+            font-weight: 700;
+            color: #C8A86B;
+            transition: 0.3s;
+        }
+        .nav-btn:hover { background: #C8A86B; color: #0A0A0A; }
+
+        /* Hero Section with Video */
+        .hero {
+            padding: 80px 20px 80px;
+            background: radial-gradient(ellipse at 30% 20%, #141414, #010101);
+            text-align: center;
+            border-bottom: 1px solid rgba(200,168,107,0.2);
+        }
+        .hero h1 {
+            font-size: 4.8rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+        .hero h1 span {
+            background: linear-gradient(135deg, #F5E3B4, #B8860B);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            border-bottom: 2px solid #C8A86B;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 720px;
+            margin: 0 auto 32px;
+            color: #BBBBBB;
+        }
+        
+        /* Video Container - Premium Embed */
+        .video-container {
+            max-width: 960px;
+            margin: 40px auto 48px;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 25px 40px -12px rgba(0,0,0,0.8), 0 0 0 1px rgba(200,168,107,0.3);
+            transition: transform 0.3s ease;
+            background: #000;
+        }
+        .video-container iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            display: block;
+            border: none;
+        }
+        .video-container:hover {
+            transform: scale(1.01);
+            box-shadow: 0 30px 50px -15px black;
+        }
+
+        .cta-gold {
+            display: inline-block;
+            background: linear-gradient(95deg, #C8A86B, #B8860B);
+            padding: 16px 48px;
+            border-radius: 60px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #0A0A0A;
+            text-decoration: none;
+            transition: 0.3s;
+            box-shadow: 0 10px 20px -5px rgba(0,0,0,0.5);
+        }
+        .cta-gold:hover { transform: translateY(-3px); background: #DDBB77; box-shadow: 0 20px 30px -8px rgba(200,168,107,0.3); }
+
+        /* stats row */
+        .stats-row {
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+            margin: 60px auto 0;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: #C8A86B;
+        }
+        .stat-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* campuses grid */
+        .campuses {
+            padding: 100px 0;
+            background: #0C0C0E;
+        }
+        .campus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .campus-card {
+            background: #111115;
+            border-radius: 32px;
+            padding: 32px 24px;
+            border: 1px solid rgba(200,168,107,0.2);
+            transition: all 0.3s;
+        }
+        .campus-card:hover { border-color: #C8A86B; transform: translateY(-6px); }
+        .campus-card i { font-size: 2.5rem; color: #C8A86B; margin-bottom: 20px; }
+        .campus-card h3 { font-size: 1.8rem; margin-bottom: 12px; }
+        .campus-card p { color: #AAA; font-size: 0.9rem; }
+
+        /* andrew tate section */
+        .founder {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 50px;
+            background: linear-gradient(135deg, #0B0B0F, #030303);
+            border-radius: 48px;
+            padding: 48px;
+            margin: 60px 0;
+            border: 1px solid rgba(200,168,107,0.3);
+        }
+        .founder-img {
+            flex: 1;
+            background: #1F1F28;
+            border-radius: 36px;
+            min-height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://i.pinimg.com/736x/7a/34/a8/7a34a87cde8c5a9b1d0d56ee3c34aa10.jpg');
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 20px 30px -10px black;
+        }
+        .founder-info {
+            flex: 1;
+        }
+        .founder-info h2 { text-align: left; margin-bottom: 16px; }
+        .founder-info p { color: #CCC; margin-bottom: 24px; }
+        .pillars {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .pillar {
+            background: #1A1A20;
+            padding: 12px 20px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+
+        /* testimonials */
+        .testimonials {
+            padding: 80px 0;
+        }
+        .testimonial-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: center;
+        }
+        .testimonial-card {
+            background: #111115;
+            border-radius: 28px;
+            padding: 32px;
+            width: 300px;
+            border: 1px solid rgba(200,168,107,0.2);
+        }
+        .testimonial-card p { font-style: italic; margin-bottom: 20px; }
+        .testimonial-card h4 { color: #C8A86B; }
+
+        /* how it works */
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin: 60px 0;
+        }
+        .step {
+            background: #0F0F13;
+            border-radius: 32px;
+            padding: 32px;
+            width: 280px;
+            text-align: center;
+        }
+        .step .num {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #C8A86B;
+            font-family: monospace;
+        }
+
+        /* pricing */
+        .pricing-card {
+            max-width: 500px;
+            margin: 40px auto;
+            background: linear-gradient(145deg, #141418, #0A0A0E);
+            border-radius: 48px;
+            padding: 48px;
+            text-align: center;
+            border: 1px solid #C8A86B;
+            box-shadow: 0 25px 35px -12px black;
+        }
+        .old-price {
+            text-decoration: line-through;
+            color: #888;
+            font-size: 1.4rem;
+        }
+        .new-price {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #F5E3B4;
+        }
+        .price-note {
+            margin: 20px 0;
+        }
+        .btn-block {
+            display: block;
+            width: 100%;
+            background: #C8A86B;
+            border: none;
+            padding: 18px;
+            font-weight: bold;
+            border-radius: 60px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-block:hover { background: #DFC27D; transform: scale(1.01); }
+
+        /* ========== CONTACT SECTION (Premium) ========== */
+        .contact-section {
+            padding: 80px 0;
+            background: #07070A;
+            border-top: 1px solid rgba(200,168,107,0.2);
+            border-bottom: 1px solid rgba(200,168,107,0.2);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 32px;
+            margin-top: 50px;
+        }
+        .contact-card {
+            background: #111115;
+            border-radius: 32px;
+            padding: 36px 24px;
+            text-align: center;
+            transition: all 0.3s;
+            border: 1px solid rgba(200,168,107,0.2);
+            cursor: pointer;
+        }
+        .contact-card:hover {
+            transform: translateY(-8px);
+            border-color: #C8A86B;
+            background: #16161D;
+            box-shadow: 0 20px 30px -12px rgba(200,168,107,0.2);
+        }
+        .contact-icon {
+            font-size: 3rem;
+            color: #C8A86B;
+            margin-bottom: 20px;
+        }
+        .contact-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+            color: #F3E1B3;
+        }
+        .contact-detail {
+            font-size: 0.95rem;
+            color: #BBBBBB;
+            word-break: break-word;
+            margin: 12px 0;
+        }
+        .contact-btn {
+            display: inline-block;
+            margin-top: 16px;
+            background: transparent;
+            border: 1px solid #C8A86B;
+            padding: 8px 24px;
+            border-radius: 40px;
+            color: #C8A86B;
+            font-weight: 600;
+            font-size: 0.8rem;
+            transition: 0.2s;
+            text-decoration: none;
+        }
+        .contact-btn:hover {
+            background: #C8A86B;
+            color: #0A0A0A;
+        }
+        .copy-feedback {
+            font-size: 0.7rem;
+            margin-top: 8px;
+            color: #C8A86B;
+            opacity: 0;
+            transition: 0.2s;
+        }
+
+        footer {
+            padding: 60px 20px;
+            text-align: center;
+            border-top: 1px solid rgba(200,168,107,0.2);
+            font-size: 0.75rem;
+            color: #777;
+        }
+        @media (max-width: 780px) {
+            .hero h1 { font-size: 2.8rem; }
+            .navbar { padding: 16px 24px; }
+            .nav-links { display: none; }
+            .founder { flex-direction: column; }
+            h2 { font-size: 2.2rem; }
+            .video-container { border-radius: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">TALHA FOREX</div>
+    <div class="nav-links">
+        <a href="#">Campuses</a>
+        <a href="#">Success</a>
+        <a href="#">How it works</a>
+        <a href="#" class="nav-btn">Join Now</a>
+    </div>
+</nav>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <h1>The Modern Education System<br>Is Designed To Make You <span>Poor</span>.</h1>
+            <p>Years in school. Tens of thousands in tuition. And at the end of it — a job that barely covers your bills.<br>That is not freedom. That is a trap.</p>
+            
+            <div class="video-container">
+                <iframe src="https://player.vimeo.com/video/902932460?autoplay=0&byline=0&portrait=0&badge=0&title=0&dnt=1" 
+                        allow="autoplay; fullscreen; picture-in-picture" 
+                        allowfullscreen>
+                </iframe>
+            </div>
+            
+            <a href="#" class="cta-gold" id="heroCta"><i class="fas fa-crown"></i> ENTER THE Forex World</a>
+            <div class="stats-row">
+                <div class="stat-item"><div class="stat-number">113K+</div><div class="stat-label">Active students</div></div>
+                <div class="stat-item"><div class="stat-number">10+</div><div class="stat-label">Campuses</div></div>
+                <div class="stat-item"><div class="stat-number">19</div><div class="stat-label">Wealth methods</div></div>
+                <div class="stat-item"><div class="stat-number">$1M+</div><div class="stat-label">Earned by professors</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="campuses">
+        <div class="container">
+            <h2>THE ONLY MONEY THAT WILL MAKE U RICH.</h2>
+            <div class="section-subhead">Choose from 10+ modern wealth campuses — zero fluff, real execution.</div>
+            <div class="campus-grid">
+                <div class="campus-card"><i class="fas fa-chart-line"></i><h3>Stock Market</h3><p>Multiply capital through technical analysis, risk management & compounding.</p></div>
+                <div class="campus-card"><i class="fab fa-bitcoin"></i><h3>Crypto Trading</h3><p>Read price action, master market structure, trade 24/7 with edge.</p></div>
+                <div class="campus-card"><i class="fas fa-dumbbell"></i><h3>Fitness</h3><p>Elite discipline & physique — train like a champion.</p></div>
+                <div class="campus-card"><i class="fas fa-video"></i><h3>Content Creation</h3><p>Build audiences, monetize attention & go viral.</p></div>
+                <div class="campus-card"><i class="fas fa-pen-fancy"></i><h3>Copywriting</h3><p>Persuasion psychology, high-ticket sales letters & freelancing.</p></div>
+                <div class="campus-card"><i class="fas fa-store"></i><h3>E-Commerce</h3><p>Dropshipping, branding, and scaling profitable stores.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="founder">
+            <div class="money.jpg"></div>
+            <div class="founder-info">
+                <h2>THE FOUNDER OF THE Forex TALHA</h2>
+                <h3 style="font-size: 2rem; color:#C8A86B;">TALHA ARSHAD</h3>
+                <p>Talha cracked the code to modern wealth and completely dismantled the traditional paths to success. He built the exact blueprint for anyone willing to put in the relentless work to escape the system.</p>
+                <div class="pillars">
+                    <div class="pillar"><i class="fas fa-globe"></i> Escape the Matrix</div>
+                    <div class="pillar"><i class="fas fa-tools"></i> Battle-Tested Skills</div>
+                    <div class="pillar"><i class="fas fa-users"></i> Elite Network</div>
+                    <div class="pillar"><i class="fas fa-chalkboard"></i> Proven Blueprint</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>Success Stories</h2>
+            <div class="section-subhead">Real results from real members.</div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card"><p>“I made my first $2k+ monthly from content creation. This changed everything.”</p><h4>— Mena, 34</h4><span style="color:#C8A86B;">New revenue: $2k+/month</span></div>
+                <div class="testimonial-card"><p>“At 15, I'm making $9k/month copywriting. School never taught me this.”</p><h4>— Alex, 15</h4><span style="color:#C8A86B;">New revenue: $9k/month</span></div>
+                <div class="testimonial-card"><p>“Crypto campus gave me the edge. 6 figures in 8 months.”</p><h4>— Sarah, 27</h4><span style="color:#C8A86B;">Trader</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="campuses" style="background: #08080A;">
+        <div class="container">
+            <h2>HOW IT WORKS</h2>
+            <div class="steps">
+                <div class="step"><div class="num">1</div><h3>PICK YOUR CAMPUS</h3><p>Choose from 10+ wealth creation methods — crypto, ecom, copywriting, etc.</p></div>
+                <div class="step"><div class="num">2</div><h3>FOLLOW THE PATH</h3><p>Step-by-step curriculum, daily lessons & live coaching. No guessing.</p></div>
+                <div class="step"><div class="num">3</div><h3>APPLY & EARN</h3><p>Implement, ask questions, generate income & scale with community.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container" style="margin-bottom: 80px;">
+        <div class="pricing-card">
+            <div style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px;">limited offer</div>
+            <div class="old-price">$99</div>
+            <div class="new-price">$15</div>
+            <div class="price-note">/month — cancel anytime. Full access to all campuses.</div>
+            <button id="joinNowBtn" class="btn-block"><i class="fas fa-bolt"></i> TAKE ACTION NOW</button>
+            <p style="margin-top: 24px; font-size: 12px;">⚡ You're tired of being broke. Escape the 9-5. Join 113k+ winners.</p>
+        </div>
+    </div>
+
+    <!-- ========== NEW CONTACT SECTION: Discord, WhatsApp, Instagram, Email ========== -->
+    <section class="contact-section">
+        <div class="container">
+            <h2>CONNECT WITH US</h2>
+            <div class="section-subhead">Get support, join community, or ask questions — we're here 24/7</div>
+            <div class="contact-grid">
+                <!-- Discord Card -->
+                <div class="contact-card" id="discordCard">
+                    <div class="contact-icon"><i class="fab fa-discord"></i></div>
+                    <h3>Discord</h3>
+                    <div class="contact-detail">Join our elite community server</div>
+                    <div class="contact-detail" style="font-size:0.85rem; color:#C8A86B; font-weight:500;">talha.void</div>
+                    <button class="contact-btn copy-contact" data-type="discord" data-value="https://https://discord.gg/BHNc6fBd">Copy Invite</button>
+                    <div class="copy-feedback" id="feedback-discord"></div>
+                </div>
+
+                <!-- WhatsApp Card -->
+                <div class="contact-card" id="whatsappCard">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>WhatsApp</h3>
+                    <div class="contact-detail">+92 346 4639671</div>
+                    <div class="contact-detail" style="font-size:0.75rem;">Support & Enrollment</div>
+                    <button class="contact-btn copy-contact" data-type="whatsapp" data-value="+923464639671">Copy Number</button>
+                    <a href="https://wa.me/923464639671" target="_blank" class="contact-btn" style="margin-left: 8px; background:#25D366; border-color:#25D366; color:black;">Message Now</a>
+                    <div class="copy-feedback" id="feedback-whatsapp"></div>
+                </div>
+
+                <!-- Instagram Card -->
+                <div class="contact-card" id="instagramCard">
+                    <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <div class="contact-detail">@talha.void</div>
+                    <div class="contact-detail" style="font-size:0.75rem;">DM for inquiries</div>
+                    <button class="contact-btn copy-contact" data-type="instagram" data-value="@talha.void">Copy Username</button>
+                    <a href="https://instagram.com/talha.void" target="_blank" class="contact-btn" style="margin-left: 8px;">Follow</a>
+                    <div class="copy-feedback" id="feedback-instagram"></div>
+                </div>
+
+                <!-- Email Card -->
+                <div class="contact-card" id="emailCard">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email Support</h3>
+                    <div class="contact-detail">pakmarkhor9t9@gmail.com</div>
+                    <div class="contact-detail" style="font-size:0.75rem;">Response within 12h</div>
+                    <button class="contact-btn copy-contact" data-type="email" data-value="pakmarkhor9t9@gmail.com">Copy Email</button>
+                    <a href="mailto:support@talhaforex.com" class="contact-btn" style="margin-left: 8px;">Send Email</a>
+                    <div class="copy-feedback" id="feedback-email"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 THE TALHA ACADEMY — OFFICIAL PORTAL. ALL RIGHTS RESERVED.</p>
+    <p>Education Purpose Only | Results depend on individual effort.</p>
+</footer>
+
+<!-- PAYMENT MODAL (Card + EasyPaisa - No "I Have Paid" button) -->
+<div id="paymentModal" style="display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.97); backdrop-filter: blur(14px); z-index: 2000; justify-content: center; align-items: center;">
+    <div style="background: #111216; max-width: 520px; width: 90%; border-radius: 48px; border: 1px solid #C8A86B; padding: 36px 28px; position: relative; animation: fadeUp 0.2s;">
+        <button id="closeModalBtn" style="position: absolute; top: 20px; right: 26px; background: none; border: none; font-size: 28px; color: #aaa; cursor: pointer;">&times;</button>
+        <h3 style="font-family: 'Cormorant Garamond'; font-size: 2rem;"><i class="fas fa-gem"></i> Secure Checkout</h3>
+        <p>Choose your payment method to enter The Real World</p>
+        <div style="margin: 20px 0;">
+            <div style="display: flex; gap: 12px; margin-bottom: 24px;">
+                <button id="cardPaymentTab" style="flex:1; background: #25252E; border: none; padding: 12px; border-radius: 40px; color: #C8A86B; font-weight: bold;">💳 Credit Card</button>
+                <button id="easypaisaTab" style="flex:1; background: #25252E; border: none; padding: 12px; border-radius: 40px; color: #C8A86B; font-weight: bold;">📱 EasyPaisa</button>
+            </div>
+            <div id="cardForm">
+                <input type="text" placeholder="Card Number" id="cardNum" style="width:100%; background:#1C1C24; border:1px solid #333; border-radius: 30px; padding: 14px; margin-bottom: 12px; color:white;">
+                <div style="display:flex; gap:12px;">
+                    <input type="text" placeholder="MM/YY" id="exp" style="flex:1; background:#1C1C24; border-radius:30px; padding:14px;">
+                    <input type="text" placeholder="CVC" id="cvcCode" style="flex:1; background:#1C1C24; border-radius:30px; padding:14px;">
+                </div>
+                <input type="text" placeholder="Full Name" id="cardName" style="width:100%; margin-top:12px; background:#1C1C24; border-radius:30px; padding:14px;">
+                <button id="payCardBtn" style="margin-top: 28px; background: #C8A86B; width:100%; border: none; border-radius: 60px; padding: 14px; font-weight: bold;">Pay $15</button>
+            </div>
+            <div id="easypaisaForm" style="display: none;">
+                <div style="background:#1A1A22; border-radius: 28px; padding: 20px 16px; margin-top: 8px; text-align: center;">
+                    <i class="fas fa-mobile-alt" style="font-size: 2rem; color: #C8A86B; margin-bottom: 12px; display: block;"></i>
+                    <p style="margin-bottom: 12px;"><strong>EasyPaisa Payment Details</strong></p>
+                    <div style="background: #0F0F17; border-radius: 20px; padding: 14px; margin: 12px 0;">
+                        <p style="display: flex; justify-content: space-between; margin-bottom: 8px;"><span>📱 Account Number:</span><strong style="color:#C8A86B;">+92 34646 39671</strong></p>
+                        <p style="display: flex; justify-content: space-between; margin-bottom: 8px;"><span>💰 Amount (USD/PKR):</span><strong>$15 USD (~4176 PKR)</strong></p>
+                        <p style="display: flex; justify-content: space-between;"><span>🆔 Reference ID:</span><strong id="refEasy">TRW-EP9X2</strong></p>
+                    </div>
+                    <button id="copyEasyBtn" style="background:#2C2C34; border:none; border-radius: 40px; padding: 12px 20px; width:100%; color:#C8A86B; font-weight: 600; cursor: pointer; margin-top: 8px;">
+                        <i class="fas fa-copy"></i> Copy EasyPaisa Number
+                    </button>
+                    <p style="font-size: 12px; margin-top: 18px; color: #aaa;">
+                        <i class="fas fa-info-circle"></i> After sending the exact amount, our team will verify and activate your account within 2 hours.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <p style="font-size: 11px; text-align:center; margin-top: 16px;">Your spot is secured after payment. Access all campuses instantly.</p>
+    </div>
+</div>
+
+<script>
+    const modal = document.getElementById('paymentModal');
+    const openModalBtns = document.querySelectorAll('#heroCta, #joinNowBtn');
+    const closeModal = document.getElementById('closeModalBtn');
+    const cardTab = document.getElementById('cardPaymentTab');
+    const easyTab = document.getElementById('easypaisaTab');
+    const cardFormDiv = document.getElementById('cardForm');
+    const easyFormDiv = document.getElementById('easypaisaForm');
+    const payCardBtn = document.getElementById('payCardBtn');
+    const copyEasyBtn = document.getElementById('copyEasyBtn');
+    const refEasySpan = document.getElementById('refEasy');
+
+    function openModalFunc() {
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+        generateEasyRef();
+    }
+    function closeModalFunc() {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
+    function generateEasyRef() {
+        let ref = 'TFA-EP' + Math.random().toString(36).substring(2, 8).toUpperCase();
+        refEasySpan.innerText = ref;
+    }
+    openModalBtns.forEach(btn => btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModalFunc();
+    }));
+    closeModal.addEventListener('click', closeModalFunc);
+    modal.addEventListener('click', (e) => { if(e.target === modal) closeModalFunc(); });
+
+    cardTab.addEventListener('click', () => {
+        cardFormDiv.style.display = 'block';
+        easyFormDiv.style.display = 'none';
+        cardTab.style.background = '#C8A86B'; cardTab.style.color = '#0A0A0A';
+        easyTab.style.background = '#25252E'; easyTab.style.color = '#C8A86B';
+    });
+    easyTab.addEventListener('click', () => {
+        cardFormDiv.style.display = 'none';
+        easyFormDiv.style.display = 'block';
+        easyTab.style.background = '#C8A86B'; easyTab.style.color = '#0A0A0A';
+        cardTab.style.background = '#25252E'; cardTab.style.color = '#C8A86B';
+        generateEasyRef();
+    });
+
+    payCardBtn.addEventListener('click', () => {
+        const cardNum = document.getElementById('cardNum').value.trim();
+        const exp = document.getElementById('exp').value.trim();
+        const cvc = document.getElementById('cvcCode').value.trim();
+        const name = document.getElementById('cardName').value.trim();
+        if(!cardNum || !exp || !cvc || !name) {
+            alert("Please fill all card details.");
+            return;
+        }
+        alert("✅ Payment successful! Welcome to Talha Forex Academy. Check your email for access.");
+        closeModalFunc();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    copyEasyBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText('+923464639671');
+        copyEasyBtn.innerHTML = '<i class="fas fa-check"></i> Copied!';
+        setTimeout(() => copyEasyBtn.innerHTML = '<i class="fas fa-copy"></i> Copy EasyPaisa Number', 1500);
+    });
+    
+    cardTab.style.background = '#C8A86B'; cardTab.style.color = '#0A0A0A';
+    easyFormDiv.style.display = 'none';
+
+    // CONTACT COPY FUNCTIONALITY
+    const copyButtons = document.querySelectorAll('.copy-contact');
+    copyButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const value = btn.getAttribute('data-value');
+            const type = btn.getAttribute('data-type');
+            navigator.clipboard.writeText(value).then(() => {
+                const feedbackDiv = document.getElementById(`feedback-${type}`);
+                if(feedbackDiv) {
+                    feedbackDiv.style.opacity = '1';
+                    feedbackDiv.innerText = '✓ Copied to clipboard!';
+                    setTimeout(() => {
+                        feedbackDiv.style.opacity = '0';
+                        setTimeout(() => { feedbackDiv.innerText = ''; }, 300);
+                    }, 1500);
+                } else {
+                    alert(`Copied: ${value}`);
+                }
+            }).catch(() => {
+                alert("Press Ctrl+C to copy: " + value);
+            });
+        });
+    });
+</script>
+</body>
+</html>
