@@ -125,6 +125,7 @@
             color: #BBBBBB;
         }
         
+        /* Video Container - Premium Embed */
         .video-container {
             max-width: 960px;
             margin: 40px auto 48px;
@@ -160,6 +161,7 @@
         }
         .cta-gold:hover { transform: translateY(-3px); background: #DDBB77; box-shadow: 0 20px 30px -8px rgba(200,168,107,0.3); }
 
+        /* stats row */
         .stats-row {
             display: flex;
             justify-content: center;
@@ -167,11 +169,25 @@
             flex-wrap: wrap;
             margin: 60px auto 0;
         }
-        .stat-item { text-align: center; }
-        .stat-number { font-size: 2.6rem; font-weight: 800; color: #C8A86B; }
-        .stat-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: #C8A86B;
+        }
+        .stat-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
 
-        .campuses { padding: 100px 0; background: #0C0C0E; }
+        /* campuses grid */
+        .campuses {
+            padding: 100px 0;
+            background: #0C0C0E;
+        }
         .campus-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -190,6 +206,7 @@
         .campus-card h3 { font-size: 1.8rem; margin-bottom: 12px; }
         .campus-card p { color: #AAA; font-size: 0.9rem; }
 
+        /* founder section */
         .founder {
             display: flex;
             flex-wrap: wrap;
@@ -206,19 +223,43 @@
             background: #1F1F28;
             border-radius: 36px;
             min-height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             background-image: url('https://i.pinimg.com/736x/7a/34/a8/7a34a87cde8c5a9b1d0d56ee3c34aa10.jpg');
             background-size: cover;
             background-position: center;
             box-shadow: 0 20px 30px -10px black;
         }
-        .founder-info { flex: 1; }
+        .founder-info {
+            flex: 1;
+        }
         .founder-info h2 { text-align: left; margin-bottom: 16px; }
         .founder-info p { color: #CCC; margin-bottom: 24px; }
-        .pillars { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 20px; }
-        .pillar { background: #1A1A20; padding: 12px 20px; border-radius: 60px; font-weight: 600; font-size: 0.8rem; }
+        .pillars {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .pillar {
+            background: #1A1A20;
+            padding: 12px 20px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
 
-        .testimonials { padding: 80px 0; }
-        .testimonial-grid { display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; }
+        /* testimonials */
+        .testimonials {
+            padding: 80px 0;
+        }
+        .testimonial-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: center;
+        }
         .testimonial-card {
             background: #111115;
             border-radius: 28px;
@@ -229,6 +270,7 @@
         .testimonial-card p { font-style: italic; margin-bottom: 20px; }
         .testimonial-card h4 { color: #C8A86B; }
 
+        /* how it works */
         .steps {
             display: flex;
             flex-wrap: wrap;
@@ -243,8 +285,14 @@
             width: 280px;
             text-align: center;
         }
-        .step .num { font-size: 3rem; font-weight: 800; color: #C8A86B; font-family: monospace; }
+        .step .num {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #C8A86B;
+            font-family: monospace;
+        }
 
+        /* pricing */
         .pricing-card {
             max-width: 500px;
             margin: 40px auto;
@@ -255,9 +303,19 @@
             border: 1px solid #C8A86B;
             box-shadow: 0 25px 35px -12px black;
         }
-        .old-price { text-decoration: line-through; color: #888; font-size: 1.4rem; }
-        .new-price { font-size: 3.5rem; font-weight: 800; color: #F5E3B4; }
-        .price-note { margin: 20px 0; }
+        .old-price {
+            text-decoration: line-through;
+            color: #888;
+            font-size: 1.4rem;
+        }
+        .new-price {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #F5E3B4;
+        }
+        .price-note {
+            margin: 20px 0;
+        }
         .btn-block {
             display: block;
             width: 100%;
@@ -272,6 +330,7 @@
         }
         .btn-block:hover { background: #DFC27D; transform: scale(1.01); }
 
+        /* ========== CONTACT SECTION (Premium) ========== */
         .contact-section {
             padding: 80px 0;
             background: #07070A;
@@ -293,10 +352,28 @@
             border: 1px solid rgba(200,168,107,0.2);
             cursor: pointer;
         }
-        .contact-card:hover { transform: translateY(-8px); border-color: #C8A86B; background: #16161D; }
-        .contact-icon { font-size: 3rem; color: #C8A86B; margin-bottom: 20px; }
-        .contact-card h3 { font-size: 1.6rem; margin-bottom: 12px; color: #F3E1B3; }
-        .contact-detail { font-size: 0.95rem; color: #BBBBBB; word-break: break-word; margin: 12px 0; }
+        .contact-card:hover {
+            transform: translateY(-8px);
+            border-color: #C8A86B;
+            background: #16161D;
+            box-shadow: 0 20px 30px -12px rgba(200,168,107,0.2);
+        }
+        .contact-icon {
+            font-size: 3rem;
+            color: #C8A86B;
+            margin-bottom: 20px;
+        }
+        .contact-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+            color: #F3E1B3;
+        }
+        .contact-detail {
+            font-size: 0.95rem;
+            color: #BBBBBB;
+            word-break: break-word;
+            margin: 12px 0;
+        }
         .contact-btn {
             display: inline-block;
             margin-top: 16px;
@@ -310,156 +387,188 @@
             transition: 0.2s;
             text-decoration: none;
         }
-        .contact-btn:hover { background: #C8A86B; color: #0A0A0A; }
-        .copy-feedback { font-size: 0.7rem; margin-top: 8px; color: #C8A86B; opacity: 0; transition: 0.2s; }
+        .contact-btn:hover {
+            background: #C8A86B;
+            color: #0A0A0A;
+        }
+        .copy-feedback {
+            font-size: 0.7rem;
+            margin-top: 8px;
+            color: #C8A86B;
+            opacity: 0;
+            transition: 0.2s;
+        }
 
-        footer { padding: 60px 20px; text-align: center; border-top: 1px solid rgba(200,168,107,0.2); font-size: 0.75rem; color: #777; }
+        footer {
+            padding: 60px 20px;
+            text-align: center;
+            border-top: 1px solid rgba(200,168,107,0.2);
+            font-size: 0.75rem;
+            color: #777;
+        }
 
-        /* ========== PREMIUM COMMENT WIDGET (SMALL YELLOW BUBBLE + MESSAGE CENTER) ========== */
-        .comment-trigger {
+        /* ========== NEW: YELLOW COMMENT BUBBLE (READY TO CHANGE YOUR LIFE) ========== */
+        .life-change-bubble {
             position: fixed;
             bottom: 30px;
             right: 30px;
             z-index: 1000;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.4));
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
         }
-        .bubble-btn {
-            background: linear-gradient(135deg, #FFD966, #F5B81B);
+        .bubble-wrapper {
+            background: linear-gradient(135deg, #FFD966 0%, #F0B429 100%);
             border-radius: 60px;
+            padding: 4px;
+            box-shadow: 0 10px 25px -5px rgba(240,180,41,0.5);
+        }
+        .bubble-content {
+            background: #FFE484;
+            border-radius: 56px;
             padding: 14px 24px;
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 14px;
+            font-family: 'Inter', sans-serif;
             font-weight: 800;
-            font-family: 'Inter', sans-serif;
             color: #1F1A0A;
-            border: 1px solid rgba(255,215,0,0.7);
-            box-shadow: 0 8px 18px rgba(0,0,0,0.3);
-            transition: 0.2s;
+            border: 1px solid rgba(255,215,0,0.6);
         }
-        .bubble-btn i { font-size: 1.6rem; animation: gentlePulse 1.8s infinite; }
-        .bubble-btn span { font-size: 0.9rem; letter-spacing: -0.2px; text-transform: uppercase; }
-        .bubble-btn strong { font-size: 1.1rem; background: #4A2A00; -webkit-background-clip: text; background-clip: text; color: #FFE484; }
-        @keyframes gentlePulse {
-            0% { transform: scale(1); text-shadow: 0 0 0px gold; }
-            50% { transform: scale(1.1); text-shadow: 0 0 5px #FFD700; }
-            100% { transform: scale(1); text-shadow: 0 0 0px gold; }
+        .bubble-content i {
+            font-size: 1.8rem;
+            color: #B45309;
+            animation: pulseIcon 1.5s infinite;
         }
-        .comment-trigger:hover { transform: translateY(-5px) scale(1.02); }
-
-        /* Premium Message Center Modal */
-        .message-center {
+        .bubble-text {
+            font-size: 1rem;
+            letter-spacing: -0.2px;
+            text-transform: uppercase;
+        }
+        .bubble-text span {
+            font-size: 1.2rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #A75D00, #4A2A00);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+        .bubble-sub {
+            font-size: 0.7rem;
+            font-weight: 600;
+            opacity: 0.8;
+            margin-top: 2px;
+        }
+        /* comment tail effect */
+        .bubble-wrapper::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            right: 20px;
+            width: 18px;
+            height: 18px;
+            background: linear-gradient(135deg, #F0B429, #FFD966);
+            transform: rotate(45deg);
+            border-radius: 4px;
+            z-index: -1;
+        }
+        @keyframes pulseIcon {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.9; text-shadow: 0 0 5px gold; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .life-change-bubble:hover {
+            transform: translateY(-6px) scale(1.02);
+        }
+        /* comment section style (popup when clicked) */
+        .comment-modal {
             position: fixed;
-            bottom: 100px;
+            bottom: 110px;
             right: 30px;
-            width: 380px;
-            max-width: calc(100vw - 40px);
-            background: rgba(18, 18, 24, 0.98);
-            backdrop-filter: blur(20px);
-            border-radius: 40px;
-            border: 1px solid rgba(255, 200, 70, 0.5);
-            box-shadow: 0 25px 45px rgba(0,0,0,0.6), 0 0 0 1px rgba(245, 184, 27, 0.3);
+            width: 320px;
+            background: #1A1A22;
+            border-radius: 32px;
+            border: 1px solid #FFD966;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.6);
             z-index: 1001;
-            transition: all 0.25s ease;
-            font-family: 'Inter', sans-serif;
+            backdrop-filter: blur(16px);
+            background: rgba(26,26,34,0.98);
+            padding: 0;
             overflow: hidden;
+            transition: 0.2s;
+            font-family: 'Inter', sans-serif;
         }
-        .message-header {
-            background: linear-gradient(105deg, #F0B429, #D48D1A);
-            padding: 18px 22px;
+        .comment-header {
+            background: linear-gradient(95deg, #F0B429, #D48D1A);
+            padding: 14px 20px;
+            color: #0A0A0A;
+            font-weight: 800;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            color: #0A0A0A;
         }
-        .message-header h3 {
-            font-weight: 800;
-            font-size: 1.3rem;
+        .comment-header h4 {
             margin: 0;
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            font-size: 1.1rem;
         }
-        .close-msg {
-            background: rgba(0,0,0,0.2);
+        .close-comment {
+            background: none;
             border: none;
             font-size: 1.4rem;
             cursor: pointer;
             color: #2A1E00;
-            width: 32px;
-            height: 32px;
-            border-radius: 40px;
-            transition: 0.2s;
             font-weight: bold;
         }
-        .close-msg:hover { background: rgba(0,0,0,0.4); transform: rotate(90deg); }
-        .message-body {
-            padding: 28px 24px;
+        .comment-body {
+            padding: 24px 20px;
         }
-        .input-group {
-            margin-bottom: 20px;
-        }
-        .input-group label {
-            display: block;
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-weight: 600;
-            margin-bottom: 8px;
-            color: #C8A86B;
-        }
-        .input-group input, .input-group textarea {
+        .comment-body textarea {
             width: 100%;
-            background: #0F0F18;
-            border: 1px solid #2C2C38;
-            border-radius: 28px;
-            padding: 14px 18px;
+            background: #0F0F17;
+            border: 1px solid #FFD966;
+            border-radius: 24px;
+            padding: 14px;
             color: white;
             font-family: 'Inter', sans-serif;
-            font-size: 0.9rem;
-            transition: 0.2s;
-        }
-        .input-group input:focus, .input-group textarea:focus {
-            outline: none;
-            border-color: #FFD966;
-            box-shadow: 0 0 0 2px rgba(255, 217, 102, 0.3);
-        }
-        .input-group textarea {
             resize: vertical;
-            min-height: 90px;
+            margin-bottom: 18px;
         }
-        .msg-submit {
-            background: linear-gradient(95deg, #FFD966, #F0B429);
-            width: 100%;
+        .comment-body button {
+            background: #FFD966;
             border: none;
-            padding: 14px;
+            width: 100%;
+            padding: 12px;
             border-radius: 40px;
-            font-weight: 800;
-            font-size: 1rem;
+            font-weight: bold;
             color: #1A1A1A;
             cursor: pointer;
             transition: 0.2s;
-            margin-top: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
         }
-        .msg-submit:hover { background: #FFC107; transform: scale(0.98); letter-spacing: 0.5px; }
-        .msg-feedback {
-            margin-top: 16px;
+        .comment-body button:hover {
+            background: #FFC107;
+            transform: scale(0.98);
+        }
+        .comment-feedback {
+            margin-top: 12px;
             font-size: 0.75rem;
-            text-align: center;
             color: #FFD966;
-            font-weight: 500;
+            text-align: center;
         }
-        .hidden-msg { display: none; }
-        @media (max-width: 680px) {
-            .message-center { width: 340px; right: 16px; bottom: 90px; }
-            .bubble-btn { padding: 10px 18px; }
-            .bubble-btn span { font-size: 0.75rem; }
+        .hidden-modal {
+            display: none;
+        }
+        @media (max-width: 780px) {
+            .hero h1 { font-size: 2.8rem; }
+            .navbar { padding: 16px 24px; }
+            .nav-links { display: none; }
+            .founder { flex-direction: column; }
+            h2 { font-size: 2.2rem; }
+            .video-container { border-radius: 20px; }
+            .bubble-text { font-size: 0.8rem; }
+            .bubble-content { padding: 10px 18px; }
+            .life-change-bubble { bottom: 20px; right: 20px; }
+            .comment-modal { right: 20px; width: 290px; bottom: 100px; }
         }
     </style>
 </head>
@@ -480,9 +589,14 @@
         <div class="container">
             <h1>The Modern Education System<br>Is Designed To Make You <span>Poor</span>.</h1>
             <p>Years in school. Tens of thousands in tuition. And at the end of it — a job that barely covers your bills.<br>That is not freedom. That is a trap.</p>
+            
             <div class="video-container">
-                <iframe src="https://player.vimeo.com/video/902932460?autoplay=0&byline=0&portrait=0&badge=0&title=0&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                <iframe src="https://player.vimeo.com/video/902932460?autoplay=0&byline=0&portrait=0&badge=0&title=0&dnt=1" 
+                        allow="autoplay; fullscreen; picture-in-picture" 
+                        allowfullscreen>
+                </iframe>
             </div>
+            
             <a href="#" class="cta-gold" id="heroCta"><i class="fas fa-crown"></i> ENTER THE Forex World</a>
             <div class="stats-row">
                 <div class="stat-item"><div class="stat-number">113K+</div><div class="stat-label">Active students</div></div>
@@ -559,15 +673,47 @@
         </div>
     </div>
 
+    <!-- CONTACT SECTION (Discord, WhatsApp, Instagram, Email) -->
     <section class="contact-section">
         <div class="container">
             <h2>CONNECT WITH US</h2>
             <div class="section-subhead">Get support, join community, or ask questions — we're here 24/7</div>
             <div class="contact-grid">
-                <div class="contact-card"><div class="contact-icon"><i class="fab fa-discord"></i></div><h3>Discord</h3><div class="contact-detail">Join our elite community</div><button class="contact-btn copy-contact" data-value="https://discord.gg/BHNc6fBd">Copy Invite</button><div class="copy-feedback"></div></div>
-                <div class="contact-card"><div class="contact-icon"><i class="fab fa-whatsapp"></i></div><h3>WhatsApp</h3><div class="contact-detail">+92 346 4639671</div><button class="contact-btn copy-contact" data-value="+923464639671">Copy Number</button><a href="https://wa.me/923464639671" target="_blank" class="contact-btn" style="margin-left:8px; background:#25D366;">Message</a><div class="copy-feedback"></div></div>
-                <div class="contact-card"><div class="contact-icon"><i class="fab fa-instagram"></i></div><h3>Instagram</h3><div class="contact-detail">@talha.void</div><button class="contact-btn copy-contact" data-value="@talha.void">Copy Username</button><div class="copy-feedback"></div></div>
-                <div class="contact-card"><div class="contact-icon"><i class="fas fa-envelope"></i></div><h3>Email Support</h3><div class="contact-detail">pakmarkhor9t9@gmail.com</div><button class="contact-btn copy-contact" data-value="pakmarkhor9t9@gmail.com">Copy Email</button><div class="copy-feedback"></div></div>
+                <div class="contact-card" id="discordCard">
+                    <div class="contact-icon"><i class="fab fa-discord"></i></div>
+                    <h3>Discord</h3>
+                    <div class="contact-detail">Join our elite community server</div>
+                    <div class="contact-detail" style="font-size:0.85rem; color:#C8A86B; font-weight:500;">talha.void</div>
+                    <button class="contact-btn copy-contact" data-type="discord" data-value="https://discord.gg/BHNc6fBd">Copy Invite</button>
+                    <div class="copy-feedback" id="feedback-discord"></div>
+                </div>
+                <div class="contact-card" id="whatsappCard">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>WhatsApp</h3>
+                    <div class="contact-detail">+92 346 4639671</div>
+                    <div class="contact-detail" style="font-size:0.75rem;">Support & Enrollment</div>
+                    <button class="contact-btn copy-contact" data-type="whatsapp" data-value="+923464639671">Copy Number</button>
+                    <a href="https://wa.me/923464639671" target="_blank" class="contact-btn" style="margin-left: 8px; background:#25D366; border-color:#25D366; color:black;">Message Now</a>
+                    <div class="copy-feedback" id="feedback-whatsapp"></div>
+                </div>
+                <div class="contact-card" id="instagramCard">
+                    <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <div class="contact-detail">@talha.void</div>
+                    <div class="contact-detail" style="font-size:0.75rem;">DM for inquiries</div>
+                    <button class="contact-btn copy-contact" data-type="instagram" data-value="@talha.void">Copy Username</button>
+                    <a href="https://instagram.com/talha.void" target="_blank" class="contact-btn" style="margin-left: 8px;">Follow</a>
+                    <div class="copy-feedback" id="feedback-instagram"></div>
+                </div>
+                <div class="contact-card" id="emailCard">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email Support</h3>
+                    <div class="contact-detail">pakmarkhor9t9@gmail.com</div>
+                    <div class="contact-detail" style="font-size:0.75rem;">Response within 12h</div>
+                    <button class="contact-btn copy-contact" data-type="email" data-value="pakmarkhor9t9@gmail.com">Copy Email</button>
+                    <a href="mailto:support@talhaforex.com" class="contact-btn" style="margin-left: 8px;">Send Email</a>
+                    <div class="copy-feedback" id="feedback-email"></div>
+                </div>
             </div>
         </div>
     </section>
@@ -578,131 +724,135 @@
     <p>Education Purpose Only | Results depend on individual effort.</p>
 </footer>
 
-<!-- PAYMENT MODAL (existing functionality) -->
+<!-- PAYMENT MODAL (Card + EasyPaisa) -->
 <div id="paymentModal" style="display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.97); backdrop-filter: blur(14px); z-index: 2000; justify-content: center; align-items: center;">
-    <div style="background: #111216; max-width: 520px; width: 90%; border-radius: 48px; border: 1px solid #C8A86B; padding: 36px 28px; position: relative;">
+    <div style="background: #111216; max-width: 520px; width: 90%; border-radius: 48px; border: 1px solid #C8A86B; padding: 36px 28px; position: relative; animation: fadeUp 0.2s;">
         <button id="closeModalBtn" style="position: absolute; top: 20px; right: 26px; background: none; border: none; font-size: 28px; color: #aaa; cursor: pointer;">&times;</button>
         <h3 style="font-family: 'Cormorant Garamond'; font-size: 2rem;"><i class="fas fa-gem"></i> Secure Checkout</h3>
-        <p>Choose payment method</p>
+        <p>Choose your payment method to enter The Real World</p>
         <div style="margin: 20px 0;">
-            <div style="display: flex; gap: 12px; margin-bottom: 24px;"><button id="cardPaymentTab" style="flex:1; background:#25252E; border:none; padding:12px; border-radius:40px;">💳 Card</button><button id="easypaisaTab" style="flex:1; background:#25252E; border:none; padding:12px; border-radius:40px;">📱 EasyPaisa</button></div>
-            <div id="cardForm"><input type="text" placeholder="Card Number" id="cardNum" style="width:100%; background:#1C1C24; padding:14px; border-radius:30px; margin-bottom:12px;"><div style="display:flex; gap:12px;"><input type="text" placeholder="MM/YY" id="exp" style="flex:1; padding:14px; border-radius:30px;"><input type="text" placeholder="CVC" id="cvcCode" style="flex:1; padding:14px; border-radius:30px;"></div><input type="text" placeholder="Full Name" id="cardName" style="width:100%; margin-top:12px; padding:14px; border-radius:30px;"><button id="payCardBtn" style="margin-top:28px; background:#C8A86B; width:100%; padding:14px; border-radius:60px; font-weight:bold;">Pay $15</button></div>
-            <div id="easypaisaForm" style="display:none;"><div style="background:#1A1A22; border-radius:28px; padding:20px; text-align:center;"><p><strong>EasyPaisa: +92 34646 39671</strong></p><p>Amount: $15 USD</p><button id="copyEasyBtn" style="background:#C8A86B; border:none; padding:10px; border-radius:40px;">Copy Number</button></div></div>
+            <div style="display: flex; gap: 12px; margin-bottom: 24px;">
+                <button id="cardPaymentTab" style="flex:1; background: #25252E; border: none; padding: 12px; border-radius: 40px; color: #C8A86B; font-weight: bold;">💳 Credit Card</button>
+                <button id="easypaisaTab" style="flex:1; background: #25252E; border: none; padding: 12px; border-radius: 40px; color: #C8A86B; font-weight: bold;">📱 EasyPaisa</button>
+            </div>
+            <div id="cardForm">
+                <input type="text" placeholder="Card Number" id="cardNum" style="width:100%; background:#1C1C24; border:1px solid #333; border-radius: 30px; padding: 14px; margin-bottom: 12px; color:white;">
+                <div style="display:flex; gap:12px;">
+                    <input type="text" placeholder="MM/YY" id="exp" style="flex:1; background:#1C1C24; border-radius:30px; padding:14px;">
+                    <input type="text" placeholder="CVC" id="cvcCode" style="flex:1; background:#1C1C24; border-radius:30px; padding:14px;">
+                </div>
+                <input type="text" placeholder="Full Name" id="cardName" style="width:100%; margin-top:12px; background:#1C1C24; border-radius:30px; padding:14px;">
+                <button id="payCardBtn" style="margin-top: 28px; background: #C8A86B; width:100%; border: none; border-radius: 60px; padding: 14px; font-weight: bold;">Pay $15</button>
+            </div>
+            <div id="easypaisaForm" style="display: none;">
+                <div style="background:#1A1A22; border-radius: 28px; padding: 20px 16px; margin-top: 8px; text-align: center;">
+                    <i class="fas fa-mobile-alt" style="font-size: 2rem; color: #C8A86B; margin-bottom: 12px; display: block;"></i>
+                    <p style="margin-bottom: 12px;"><strong>EasyPaisa Payment Details</strong></p>
+                    <div style="background: #0F0F17; border-radius: 20px; padding: 14px; margin: 12px 0;">
+                        <p style="display: flex; justify-content: space-between; margin-bottom: 8px;"><span>📱 Account Number:</span><strong style="color:#C8A86B;">+92 34646 39671</strong></p>
+                        <p style="display: flex; justify-content: space-between; margin-bottom: 8px;"><span>💰 Amount (USD/PKR):</span><strong>$15 USD (~4176 PKR)</strong></p>
+                        <p style="display: flex; justify-content: space-between;"><span>🆔 Reference ID:</span><strong id="refEasy">TRW-EP9X2</strong></p>
+                    </div>
+                    <button id="copyEasyBtn" style="background:#2C2C34; border:none; border-radius: 40px; padding: 12px 20px; width:100%; color:#C8A86B; font-weight: 600; cursor: pointer; margin-top: 8px;"><i class="fas fa-copy"></i> Copy EasyPaisa Number</button>
+                    <p style="font-size: 12px; margin-top: 18px; color: #aaa;"><i class="fas fa-info-circle"></i> After sending the exact amount, our team will verify and activate your account within 2 hours.</p>
+                </div>
+            </div>
+        </div>
+        <p style="font-size: 11px; text-align:center; margin-top: 16px;">Your spot is secured after payment. Access all campuses instantly.</p>
+    </div>
+</div>
+
+<!-- ========== YELLOW COMMENT BUBBLE + SECTION (READY TO CHANGE YOUR LIFE) ========== -->
+<div class="life-change-bubble" id="lifeBubble">
+    <div class="bubble-wrapper">
+        <div class="bubble-content">
+            <i class="fas fa-comment-dots"></i>
+            <div>
+                <div class="bubble-text">⚡ READY TO CHANGE <span>YOUR LIFE?</span></div>
+                <div class="bubble-sub">Tap here — let's talk 🔥</div>
+            </div>
         </div>
     </div>
 </div>
 
-<!-- ========== PREMIUM COMMENT WIDGET: SMALL YELLOW BUBBLE + MESSAGE CENTER (EMAIL + COMMENT REQUIRED) ========== -->
-<div class="comment-trigger" id="commentTrigger">
-    <div class="bubble-btn">
-        <i class="fas fa-comment-dots"></i>
-        <span>READY TO CHANGE <strong>YOUR LIFE?</strong></span>
-        <i class="fas fa-arrow-right"></i>
+<!-- Comment Popup Modal (exactly as requested: a comment section bubble that opens) -->
+<div id="commentModal" class="comment-modal hidden-modal">
+    <div class="comment-header">
+        <h4><i class="fas fa-pen-fancy"></i> LEAVE A MESSAGE</h4>
+        <button class="close-comment" id="closeCommentBtn">&times;</button>
     </div>
-</div>
-
-<div id="messageCenter" class="message-center hidden-msg">
-    <div class="message-header">
-        <h3><i class="fas fa-pen-fancy"></i> Message Center</h3>
-        <button class="close-msg" id="closeMsgCenter">&times;</button>
-    </div>
-    <div class="message-body">
-        <div class="input-group">
-            <label><i class="fas fa-envelope"></i> Email Address *</label>
-            <input type="email" id="commentEmail" placeholder="you@example.com" autocomplete="email">
-        </div>
-        <div class="input-group">
-            <label><i class="fas fa-comment"></i> Your Message *</label>
-            <textarea id="commentText" placeholder="I'm ready to break free from the matrix. Tell me more..."></textarea>
-        </div>
-        <button class="msg-submit" id="submitMsgBtn"><i class="fas fa-bolt"></i> SEND MESSAGE & CLAIM SPOT</button>
-        <div id="msgFeedback" class="msg-feedback"></div>
+    <div class="comment-body">
+        <textarea id="userComment" rows="3" placeholder="Write your thoughts or questions... I'm ready to escape the matrix!"></textarea>
+        <button id="submitCommentBtn">💬 SEND & CLAIM YOUR SPOT</button>
+        <div id="commentFeedback" class="comment-feedback"></div>
     </div>
 </div>
 
 <script>
-    // Payment modal logic (keep as is)
+    // Payment modal logic (unchanged but functional)
     const modal = document.getElementById('paymentModal');
     const openModalBtns = document.querySelectorAll('#heroCta, #joinNowBtn');
-    const closeModalBtn = document.getElementById('closeModalBtn');
+    const closeModal = document.getElementById('closeModalBtn');
     const cardTab = document.getElementById('cardPaymentTab');
     const easyTab = document.getElementById('easypaisaTab');
     const cardFormDiv = document.getElementById('cardForm');
     const easyFormDiv = document.getElementById('easypaisaForm');
-    const payCard = document.getElementById('payCardBtn');
-    const copyEasy = document.getElementById('copyEasyBtn');
-    function openPayment() { modal.style.display = 'flex'; document.body.style.overflow = 'hidden'; }
-    function closePayment() { modal.style.display = 'none'; document.body.style.overflow = 'auto'; }
-    openModalBtns.forEach(btn => btn.addEventListener('click', (e) => { e.preventDefault(); openPayment(); }));
-    closeModalBtn.addEventListener('click', closePayment);
-    modal.addEventListener('click', (e) => { if(e.target === modal) closePayment(); });
-    cardTab.addEventListener('click', () => { cardFormDiv.style.display = 'block'; easyFormDiv.style.display = 'none'; });
-    easyTab.addEventListener('click', () => { cardFormDiv.style.display = 'none'; easyFormDiv.style.display = 'block'; });
-    payCard.addEventListener('click', () => { alert("✅ Payment successful! Welcome to Talha Forex Academy."); closePayment(); });
-    copyEasy.addEventListener('click', () => { navigator.clipboard.writeText('+923464639671'); alert("EasyPaisa number copied!"); });
-    cardFormDiv.style.display = 'block'; easyFormDiv.style.display = 'none';
-    // copy contact generic
-    document.querySelectorAll('.copy-contact').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            let val = btn.getAttribute('data-value');
-            navigator.clipboard.writeText(val);
-            let fb = btn.parentElement.querySelector('.copy-feedback');
-            if(fb) { fb.style.opacity = '1'; fb.innerText = '✓ Copied!'; setTimeout(() => { fb.style.opacity = '0'; }, 1500); }
-        });
-    });
+    const payCardBtn = document.getElementById('payCardBtn');
+    const copyEasyBtn = document.getElementById('copyEasyBtn');
+    const refEasySpan = document.getElementById('refEasy');
 
-    // PREMIUM COMMENT WIDGET LOGIC (email + comment required)
-    const trigger = document.getElementById('commentTrigger');
-    const messageCenter = document.getElementById('messageCenter');
-    const closeMsg = document.getElementById('closeMsgCenter');
-    const submitMsg = document.getElementById('submitMsgBtn');
-    const emailInput = document.getElementById('commentEmail');
-    const commentInput = document.getElementById('commentText');
-    const feedbackSpan = document.getElementById('msgFeedback');
-
-    function openMessageCenter() {
-        messageCenter.classList.remove('hidden-msg');
+    function openModalFunc() { modal.style.display = 'flex'; document.body.style.overflow = 'hidden'; generateEasyRef(); }
+    function closeModalFunc() { modal.style.display = 'none'; document.body.style.overflow = 'auto'; }
+    function generateEasyRef() { let ref = 'TFA-EP' + Math.random().toString(36).substring(2, 8).toUpperCase(); refEasySpan.innerText = ref; }
+    openModalBtns.forEach(btn => btn.addEventListener('click', (e) => { e.preventDefault(); openModalFunc(); }));
+    closeModal.addEventListener('click', closeModalFunc);
+    modal.addEventListener('click', (e) => { if(e.target === modal) closeModalFunc(); });
+    cardTab.addEventListener('click', () => { cardFormDiv.style.display = 'block'; easyFormDiv.style.display = 'none'; cardTab.style.background = '#C8A86B'; cardTab.style.color = '#0A0A0A'; easyTab.style.background = '#25252E'; easyTab.style.color = '#C8A86B'; });
+    easyTab.addEventListener('click', () => { cardFormDiv.style.display = 'none'; easyFormDiv.style.display = 'block'; easyTab.style.background = '#C8A86B'; easyTab.style.color = '#0A0A0A'; cardTab.style.background = '#25252E'; cardTab.style.color = '#C8A86B'; generateEasyRef(); });
+    payCardBtn.addEventListener('click', () => { const cardNum = document.getElementById('cardNum').value.trim(); const exp = document.getElementById('exp').value.trim(); const cvc = document.getElementById('cvcCode').value.trim(); const name = document.getElementById('cardName').value.trim(); if(!cardNum || !exp || !cvc || !name) { alert("Please fill all card details."); return; } alert("✅ Payment successful! Welcome to Talha Forex Academy. Check your email for access."); closeModalFunc(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    copyEasyBtn.addEventListener('click', () => { navigator.clipboard.writeText('+923464639671'); copyEasyBtn.innerHTML = '<i class="fas fa-check"></i> Copied!'; setTimeout(() => copyEasyBtn.innerHTML = '<i class="fas fa-copy"></i> Copy EasyPaisa Number', 1500); });
+    cardTab.style.background = '#C8A86B'; cardTab.style.color = '#0A0A0A'; easyFormDiv.style.display = 'none';
+    const copyButtons = document.querySelectorAll('.copy-contact');
+    copyButtons.forEach(btn => { btn.addEventListener('click', (e) => { const value = btn.getAttribute('data-value'); const type = btn.getAttribute('data-type'); navigator.clipboard.writeText(value).then(() => { const feedbackDiv = document.getElementById(`feedback-${type}`); if(feedbackDiv) { feedbackDiv.style.opacity = '1'; feedbackDiv.innerText = '✓ Copied!'; setTimeout(() => { feedbackDiv.style.opacity = '0'; setTimeout(() => { feedbackDiv.innerText = ''; }, 300); }, 1500); } else { alert(`Copied: ${value}`); } }).catch(() => { alert("Press Ctrl+C to copy: " + value); }); }); });
+    
+    // YELLOW BUBBLE + COMMENT SECTION LOGIC
+    const lifeBubble = document.getElementById('lifeBubble');
+    const commentModalDiv = document.getElementById('commentModal');
+    const closeCommentBtn = document.getElementById('closeCommentBtn');
+    const submitComment = document.getElementById('submitCommentBtn');
+    const commentFeedbackSpan = document.getElementById('commentFeedback');
+    
+    function openCommentModal() {
+        commentModalDiv.classList.remove('hidden-modal');
     }
-    function closeMessageCenter() {
-        messageCenter.classList.add('hidden-msg');
-        feedbackSpan.innerText = '';
+    function closeCommentModal() {
+        commentModalDiv.classList.add('hidden-modal');
     }
-    trigger.addEventListener('click', (e) => {
+    lifeBubble.addEventListener('click', (e) => {
         e.stopPropagation();
-        openMessageCenter();
+        openCommentModal();
     });
-    closeMsg.addEventListener('click', closeMessageCenter);
-    document.addEventListener('click', (e) => {
-        if (!messageCenter.contains(e.target) && !trigger.contains(e.target) && !messageCenter.classList.contains('hidden-msg')) {
-            closeMessageCenter();
-        }
-    });
-    submitMsg.addEventListener('click', () => {
-        const email = emailInput.value.trim();
-        const message = commentInput.value.trim();
-        if (email === "" || !email.includes('@') || !email.includes('.')) {
-            feedbackSpan.innerText = "⚠️ Enter a valid email address.";
-            feedbackSpan.style.color = "#FFB347";
+    closeCommentBtn.addEventListener('click', closeCommentModal);
+    // optional close when clicking outside? but keeping simple
+    submitComment.addEventListener('click', () => {
+        const userMsg = document.getElementById('userComment').value.trim();
+        if(userMsg === "") {
+            commentFeedbackSpan.innerText = "✍️ Write something — your future self will thank you.";
+            commentFeedbackSpan.style.opacity = "1";
+            setTimeout(() => { commentFeedbackSpan.innerText = ""; }, 2000);
             return;
         }
-        if (message === "") {
-            feedbackSpan.innerText = "✍️ Please write your message — we're here to help you escape.";
-            feedbackSpan.style.color = "#FFB347";
-            return;
+        commentFeedbackSpan.innerText = "🔥 MESSAGE RECEIVED! Our team will reach out. Get ready to change your life.";
+        commentFeedbackSpan.style.opacity = "1";
+        document.getElementById('userComment').value = "";
+        setTimeout(() => { closeCommentModal(); commentFeedbackSpan.innerText = ""; }, 2000);
+        // optional: send to console or trigger join modal? extra boost: open payment modal after 1 sec
+        setTimeout(() => { openModalFunc(); }, 1600);
+    });
+    document.addEventListener('click', function(e) {
+        if(!commentModalDiv.contains(e.target) && !lifeBubble.contains(e.target) && !commentModalDiv.classList.contains('hidden-modal')) {
+            closeCommentModal();
         }
-        // Success simulation (premium)
-        feedbackSpan.innerText = "✅ MESSAGE DELIVERED! Our wealth team will contact you within 2 hours. Get ready.";
-        feedbackSpan.style.color = "#FFD966";
-        // Clear fields
-        emailInput.value = "";
-        commentInput.value = "";
-        // optional: auto-open payment modal after 1.2 sec as a conversion boost
-        setTimeout(() => {
-            closeMessageCenter();
-            openPayment();   // nudges to join immediately
-        }, 1800);
-        // Also store data to console (mock)
-        console.log(`New lead: ${email} | Msg: ${message}`);
     });
 </script>
 </body>
